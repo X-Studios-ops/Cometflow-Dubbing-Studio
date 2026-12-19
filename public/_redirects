@@ -1,0 +1,2 @@
+# The app uses hash routes (#/studio), so every path can safely serve the shell.
+/* /index.html 200

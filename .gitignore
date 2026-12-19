@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+coverage
+playwright-report
+test-results
+*.log
+.env
+.env.*
+!.env.example
+preview.pid
+test-assets
